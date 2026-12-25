@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.0 (2026-12-26)
+
+- AI Browser now speaks English: the interface, menus, the aib command, error messages and the guide for agents. It follows your computer, and you can change it in Settings.
+- Mac: checking again while an update was ready, then installing it, could bring the old version back. Fixed.
+- When a site shows a human check and hides who is logged in, you are told to open the window and click it.
+- Reading the receipt of an Ego script that was killed could occasionally fail. Fixed.
+- On a very busy computer, an account opened by a program could stay on “Opening” forever. Fixed.
+
 ## 1.3.0 (2026-12-26)
 
 - One environment can hold several sites: keep a project's TikTok, X, YouTube and others together, on the same proxy, all staying logged in.
