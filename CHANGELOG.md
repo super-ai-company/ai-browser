@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (2026-12-25)
+
+- On Windows, Settings no longer shows a stray error message the first time you open the app after an update.
+
 ## 1.0.0 (2026-12-25)
 
 - First public version, for macOS and Windows.
