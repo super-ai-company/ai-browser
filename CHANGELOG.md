@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0 (2026-12-25)
+
+- Choose a window size for each account: four desktop sizes, or an Android phone.
+- Whether you or a program opens an account, it is the same browser and sites see the same.
+- Fixed a fault in 1.1.0: in windows you opened yourself, background tasks of web pages did not run, so some sites got stuck.
+
 ## 1.1.0 (2026-12-25)
 
 - The time zone and location that sites see now match the exit of the proxy. Before, sites saw the time zone of your computer.
