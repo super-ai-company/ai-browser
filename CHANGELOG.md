@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1 (2026-12-25)
+
+- Mac: videos on an external drive can now be uploaded. Before, the site only said that the upload failed.
+- Leaves by itself after 3 minutes without use and takes no memory; the aib command opens it again. Change the time in Settings.
+- Fixed an error when a script asked for help() in the installed program.
+
 ## 1.2.0 (2026-12-25)
 
 - Choose a window size for each account: four desktop sizes, or an Android phone.
