@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 (2026-12-25)
+
+- The time zone and location that sites see now match the exit of the proxy. Before, sites saw the time zone of your computer.
+- A new choice for the page language: follow the country of the exit.
+- An account now shows what time sites see and which company runs its line.
+
 ## 1.0.1 (2026-12-25)
 
 - On Windows, Settings no longer shows a stray error message the first time you open the app after an update.
